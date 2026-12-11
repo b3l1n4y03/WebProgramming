@@ -1,0 +1,7 @@
+.heading{
+    background-color: #228b22;
+}
+
+.heading.active{
+    background-color: yellowgreen;
+}

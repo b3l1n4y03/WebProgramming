@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head><title>Dad Joke</title></head>
+<body>
+  <h1>Dad Joke</h1>
+  <p id="joke"></p>
+  <script>
+    async function fetchJoke() {
+      try {
+        const response = await fetch('/joke/json');
+        const data = await response.json();
+        document.getElementById('joke').textContent = data.joke;
+      } catch {
+        document.getElementById('joke').textContent = 'Failed to load joke.';
+      }
+    }
+    fetchJoke();
+  </script>
+</body>
+</html>
